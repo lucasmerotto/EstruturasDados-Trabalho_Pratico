@@ -1,0 +1,13 @@
+Tempo total estimado: 2687.21 horas 
+
+ ======== ESTATÍSTICAS ABP ============
+Número de Nodos: 3598
+Altura: 27
+Rotações: 0
+Comparações: 3058
+
+======== ESTATÍSTICAS AVL ============
+Número de Nodos: 3598
+Altura: 13
+Rotações: 1809
+Comparações: 2152
